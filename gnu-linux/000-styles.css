@@ -1,0 +1,15 @@
+body {
+	font-family: dejavu, sans-serif;
+	font-size: 100%;
+	font-weight: normal;
+	font-style: normal;
+	border: none; 
+	margin: 0px; 
+	padding: 0;
+	background: #D5D5DB; 
+}
+
+a:link {text-decoration: none; color: #0000CC; }
+a:visited {text-decoration: none; color: #0000CC; }
+a:hover {text-decoration: none; color: #0000FF; }
+a:active {text-decoration: none; color: #0000FF; }

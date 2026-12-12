@@ -1,0 +1,41 @@
+
+
+@font-face {
+    font-family: 'dejavu';
+    src: url('webfonts/dejavusans-webfont.eot');
+    src: url('webfonts/dejavusans-webfont.eot?#iefix') format('embedded-opentype'),
+         url('webfonts/dejavusans-webfont.woff') format('woff'),
+         url('webfonts/dejavusans-webfont.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'dejavu';
+    src: url('webfonts/dejavusans-oblique-webfont.eot');
+    src: url('webfonts/dejavusans-oblique-webfont.eot?#iefix') format('embedded-opentype'),
+         url('webfonts/dejavusans-oblique-webfont.woff') format('woff'),
+         url('webfonts/dejavusans-oblique-webfont.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'dejavu';
+    src: url('webfonts/dejavusans-bold-webfont.eot');
+    src: url('webfonts/dejavusans-bold-webfont.eot?#iefix') format('embedded-opentype'),
+         url('webfonts/dejavusans-bold-webfont.woff') format('woff'),
+         url('webfonts/dejavusans-bold-webfont.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'yanone';
+    src: url('webfonts/yanonekaffeesatz-bold-webfont.eot');
+    src: url('webfonts/yanonekaffeesatz-bold-webfont.eot?#iefix') format('embedded-opentype'),
+         url('webfonts/yanonekaffeesatz-bold-webfont.woff') format('woff'),
+         url('webfonts/yanonekaffeesatz-bold-webfont.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
